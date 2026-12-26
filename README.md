@@ -40,7 +40,9 @@ L'ouverture automatique se coupe et se remet dans les réglages de l'application
 
 ## Mettre à jour
 
-Réglages, puis OK sur « Mise à jour ». Les tuiles et l'autorisation sont conservées.
+Réglages, puis OK sur « Mise à jour » : un premier OK cherche, un second installe. L'écran se ferme pendant l'installation. Il revient tout seul si l'ouverture automatique a été autorisée ; sinon, rouvrir l'application. Les tuiles et l'autorisation sont conservées.
+
+La première fois, la Fire TV demande d'autoriser Jeep Fire Launcher à installer des applications inconnues : choisir « Paramètres », l'activer, puis Retour. On peut aussi le faire à l'avance dans Paramètres, Ma Fire TV, Options pour développeurs, Installer des applications inconnues.
 
 ## Vie privée
 
