@@ -6,15 +6,31 @@
 
 Il faut une Fire TV sous Android (Fire OS 6 ou plus récent), pas sous Vega OS. Essayé sur une seule Fire TV Stick 4K Max (Fire OS 8).
 
-1. Avec l'application Downloader, ouvrir cette adresse :
+### Avec un PC Windows (recommandé)
+
+Le PC doit être sur le même réseau que la Fire TV. Il ne sert qu'une fois.
+
+1. Sur la Fire TV : Paramètres, Ma Fire TV, À propos. Appuyer sept fois sur le nom de l'appareil, puis activer le débogage ADB dans « Options pour développeurs ». Noter l'adresse IP dans À propos, Réseau.
+2. Sur le PC : télécharger [installateur-windows.zip](https://github.com/Jeep85-GH/jeep-fire-launcher/releases/download/v1.2.2/installateur-windows.zip), puis clic droit, « Extraire tout ».
+3. Dans le dossier extrait, double-cliquer sur `Installer.cmd` et suivre les questions. Si Windows affiche un avertissement : « Informations complémentaires », puis « Exécuter quand même ».
+4. Accepter le débogage sur la télé quand le message apparaît.
+5. Choisir les applications avec la tuile « + », puis couper le débogage ADB.
+
+L'installateur télécharge `adb` depuis le site de Google s'il manque, et la dernière version du launcher. Il autorise aussi l'ouverture automatique.
+
+### Sans PC, avec Downloader
+
+1. Dans l'application Downloader, ouvrir cette adresse :
 
    `https://github.com/Jeep85-GH/jeep-fire-launcher/releases/latest/download/jeep-fire-launcher.apk`
 
 2. Installer, ouvrir, puis choisir les applications avec la tuile « + ».
 
-## Ouverture automatique (facultatif)
+Sans la suite, le launcher ne s'ouvre pas tout seul.
 
-Pour s'afficher à l'allumage et avec la touche Maison, l'application a besoin d'une autorisation, à donner une seule fois depuis un ordinateur avec `adb`. Activer d'abord le débogage ADB sur la Fire TV, puis :
+## Ouverture automatique, à la main
+
+Inutile après l'installateur Windows. Pour s'afficher à l'allumage et avec la touche Maison, l'application a besoin d'une autorisation, à donner une seule fois depuis un ordinateur avec `adb`. Activer d'abord le débogage ADB sur la Fire TV, puis :
 
 ```bash
 adb connect <ip-fire-tv>:5555
